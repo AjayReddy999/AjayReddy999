@@ -245,6 +245,24 @@ mindmap
 
 ---
 
+## 🚀 Projects
+
+<div align="center">
+
+| **Project** | **What it does** | **Tech** |
+|:-----------|:----------------|:--------|
+| ⚡ [**Spark · Kafka · Cassandra Pipeline**](https://github.com/AjayReddy999/spark-kafka-cassandra-pipeline) | Streams API data through Kafka into Cassandra with Spark Structured Streaming, orchestrated by Airflow | `Spark` `Kafka` `Cassandra` `Airflow` `Docker` |
+| 🧾 [**Uber Expenses Tracking**](https://github.com/AjayReddy999/uber-expenses-tracking) | Parses Uber receipts and loads them through Airflow into Amazon Redshift, visualized in Power BI | `Airflow` `Redshift` `S3` `Python` `Power BI` |
+| 🏛️ [**SQL Data Warehouse**](https://github.com/AjayReddy999/sql-datawarehouse-project) | Bronze, Silver and Gold layers on SQL Server, publishing a star schema for analytics | `SQL Server` `T-SQL` `ETL` `Star Schema` |
+| ✅ [**ETL Validation with Python**](https://github.com/AjayReddy999/etl-validation-with-python-scripting) | Validates an Oracle → PostgreSQL ETL pipeline with Python source/target comparisons | `Python` `Pandas` `Oracle` `PostgreSQL` |
+| 🚚 [**Supply Chain Analysis: AtliQ Mart**](https://github.com/AjayReddy999/supply-chain-analysis-in-the-fmcg-domain-atliqmart) | Power BI report tracking On-Time, In-Full and OTIF delivery for an FMCG manufacturer | `Power BI` `DAX` `Data Modeling` |
+| 🏥 [**U.S. Healthcare Industry Dynamics**](https://github.com/AjayReddy999/us-healthcare-analysis-powerbi) | Multi-page Power BI analysis of hospital performance, patient outcomes and expenses (2019–2020) | `Power BI` `DAX` |
+| 💓 [**Healthcare Data Analysis**](https://github.com/AjayReddy999/healthcare-data-analysis-using-powerbi) | Power BI dashboard on hospital visitor demographics and service usage | `Power BI` `DAX` `Power Query` |
+
+</div>
+
+---
+
 ## 🎓 Education
 
 <div align="center">
