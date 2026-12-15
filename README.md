@@ -4,7 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajaykumar-networkengineer/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dajaykumarnetworkeng@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://applywizz-ajaykumarreddydevarapalli-26257.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ajaykumardevarapalli.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AjayReddy999)
 [![Phone](https://img.shields.io/badge/Phone-469--268--2398-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+14692682398)
 
@@ -16,250 +16,75 @@
 
 <div align="center">
 
-**Network Infrastructure Engineer** | **Hybrid Cloud Networking** | **Network Security & Automation**
+**Software Engineer** | **Cloud Infrastructure** | **Automation & Tooling**
 
 </div>
 
-Network Infrastructure Engineer with **4+ years** across enterprise LAN/WAN, hybrid cloud networking (**AWS/Azure**), network security, systems and identity infrastructure, and automation. Currently at **PayPal**, validating SD-WAN, firewall, and hybrid-cloud changes with network and security teams, enforcing Zero Trust access, and troubleshooting DNS, DHCP, VPN, and authentication issues across hybrid environments. Previously built and operated multi-site **Cisco and Fortinet** networks for an energy-sector client. Strong in BGP/OSPF, secure connectivity, observability, and automation with Python, Ansible, Terraform, and Netmiko/NAPALM. **M.S. Computer Science; CCNA.**
-
-**Core Competencies:**
-- 🌐 **Enterprise Networking:** BGP, OSPF, MPLS, VLANs, STP, EtherChannel, SD-WAN, Cisco IOS/NX-OS, Juniper, F5
-- ☁️ **Hybrid Cloud:** AWS VPC & Transit Gateway, Azure Virtual Networks & ExpressRoute, Site-to-Site VPN
-- 🔐 **Network Security:** Cisco ASA, Fortinet FortiGate, Palo Alto, IPSec/SSL VPN, Zero Trust, RADIUS/TACACS+
-- 🪪 **Systems & Identity:** Windows Server, Active Directory, Group Policy, Microsoft Entra ID, MFA, RBAC
-- 🤖 **Automation:** Python (Netmiko, NAPALM), Ansible, Terraform, PowerShell, Microsoft Graph API
-- 🎓 **Certifications:** Cisco Certified Network Associate (CCNA)
+Software engineer with **4+ years** of experience building automation, tooling, and cloud infrastructure in **Python, PowerShell, and Terraform**, most recently at **PayPal**. Built REST API integrations and compliance automation that cut manual operational work by **35 to 45%**, and shipped production infrastructure changes serving **5,000+ users** across AWS and Azure. **M.S. in Computer Science** with a strong foundation in networking, security, and production debugging.
 
 ---
 
-## 🏛️ Hybrid Network Infrastructure Expertise
-
-```mermaid
-graph TB
-    subgraph Edge["🏢 Enterprise Sites"]
-        A1[Multi-site LAN/WAN]
-        A2[Cisco IOS/NX-OS]
-        A3[Juniper]
-        A4[Wireless LAN]
-    end
-
-    subgraph Routing["🔀 Routing & WAN"]
-        B1[BGP / OSPF]
-        B2[MPLS]
-        B3[SD-WAN]
-        B4[F5 Load Balancing]
-    end
-
-    subgraph Security["🔐 Security Layer"]
-        C1[Cisco ASA]
-        C2[Fortinet FortiGate]
-        C3[Palo Alto]
-        C4[IPSec / SSL / GRE]
-    end
-
-    subgraph Cloud["☁️ Hybrid Cloud"]
-        D1[AWS VPC]
-        D2[AWS Transit Gateway]
-        D3[Azure VNets]
-        D4[Azure ExpressRoute]
-    end
-
-    subgraph Identity["🪪 Identity & Access"]
-        E1[Active Directory]
-        E2[Microsoft Entra ID]
-        E3[Zero Trust / MFA / RBAC]
-    end
-
-    subgraph Ops["📊 Automation & Observability"]
-        F1[Python / Ansible / Terraform]
-        F2[SolarWinds / PRTG]
-        F3[Wireshark / NetFlow]
-        F4[Prometheus / Grafana]
-    end
-
-    A1 & A2 & A3 & A4 --> B1 & B2 & B3 & B4
-    B1 & B2 & B3 & B4 --> C1 & C2 & C3 & C4
-    C1 & C2 & C3 & C4 --> D1 & D2 & D3 & D4
-    E1 & E2 & E3 -.->|Secures access| C1 & D1 & D3
-    F1 & F2 & F3 & F4 -.->|Automates & monitors| B1 & C1 & D1
-
-    style Edge fill:#667eea,stroke:#764ba2,stroke-width:3px,color:#fff
-    style Routing fill:#f093fb,stroke:#f5576c,stroke-width:3px,color:#fff
-    style Security fill:#fa709a,stroke:#fee140,stroke-width:3px,color:#fff
-    style Cloud fill:#4facfe,stroke:#00f2fe,stroke-width:3px,color:#fff
-    style Identity fill:#43e97b,stroke:#38f9d7,stroke-width:3px,color:#fff
-    style Ops fill:#30cfd0,stroke:#330867,stroke-width:3px,color:#fff
-```
-
----
-
-## 💼 Professional Experience Timeline
-
-```mermaid
-timeline
-    title Career Journey - Network Infrastructure Engineering
-    section Education
-        Aug 2019 : B.Tech Computer Science
-                 : JNTU Hyderabad, India
-    section Provenetix Consulting
-        Jan 2021 : Associate Network Engineer
-                 : Client - Crescent Petroleum
-                 : Multi-site Cisco and Fortinet networks
-        Jul 2023 : 30+ devices and 15+ segments
-                 : 10+ hybrid network paths
-    section Graduate Studies
-        Aug 2023 : M.S. Computer Science
-                 : Lamar University, Texas
-    section Current
-        Jan 2025 : Infrastructure Engineer at PayPal
-                 : SD-WAN and hybrid cloud validation
-                 : Zero Trust across 2000+ devices
-```
-
----
-
-## 🛠️ Technology Stack & Expertise
-
-```mermaid
-mindmap
-  root((Network
-    Infrastructure))
-    Networking
-      BGP
-      OSPF
-      MPLS
-      VLANs
-      STP
-      EtherChannel
-      NAT
-      QoS
-      IPv4 IPv6
-      SD-WAN
-      Cisco IOS NX-OS
-      Juniper
-      F5 Load Balancing
-    Security
-      Cisco ASA
-      Fortinet FortiGate
-      Palo Alto
-      IPSec SSL VPN
-      Zero Trust
-      Conditional Access
-      RADIUS TACACS+
-      Network Segmentation
-    Cloud
-      AWS
-        VPC
-        Transit Gateway
-      Azure
-        Virtual Networks
-        ExpressRoute
-      Site to Site VPN
-      Hybrid Connectivity
-    Automation IaC
-      Python
-        Netmiko
-        NAPALM
-      Ansible
-      Terraform
-      PowerShell
-      REST APIs
-      Microsoft Graph API
-      Git
-    Systems Identity
-      Windows Server
-      Active Directory
-      Group Policy
-      Microsoft Entra ID
-      Hybrid Identity
-      MFA RBAC IAM
-    Observability
-      SolarWinds
-      PRTG
-      Wireshark
-      tcpdump
-      NetFlow
-      Prometheus
-      Grafana
-    Operations
-      ServiceNow
-      ITIL v4
-      Change Management CAB
-      HLD LLD
-      Visio Lucidchart
-      Runbooks
-```
-
----
-
-## 📊 Technical Skills
-
-<div align="center">
-
-### **Primary Technology Stack**
+## 🛠️ Technical Skills
 
 | **Category** | **Technologies** |
 |:------------|:----------------|
-| 🌐 **Networking** | BGP, OSPF, MPLS, VLANs, STP, EtherChannel, NAT, QoS, DNS, DHCP, IPv4/IPv6, SD-WAN, Cisco IOS/NX-OS, Juniper, F5 Load Balancing |
-| 🔐 **Security** | Cisco ASA, Fortinet FortiGate, Palo Alto, IPSec/SSL VPN, Zero Trust, Conditional Access, RADIUS/TACACS+, Network Segmentation |
-| ☁️ **Cloud** | AWS VPC, Transit Gateway, Azure Virtual Networks, ExpressRoute, Site-to-Site VPN, Hybrid Connectivity |
-| 🤖 **Automation / IaC** | Python (Netmiko, NAPALM), Ansible, Terraform, PowerShell, REST APIs, Microsoft Graph API, Git |
-| 🪪 **Systems & Identity** | Windows Server Administration, Active Directory, Group Policy (GPO), Microsoft Entra ID, Hybrid Identity, MFA, RBAC, IAM |
-| 📈 **Observability** | SolarWinds, PRTG, Wireshark, tcpdump, NetFlow, Prometheus, Grafana |
-| 📋 **Operations** | ServiceNow, ITIL v4, Change Management / CAB, HLD/LLD, Visio, Lucidchart, Runbooks |
-
-</div>
+| 💻 **Languages** | Python, PowerShell, HCL (Terraform), YAML |
+| ☁️ **Cloud & Infrastructure as Code** | AWS (VPC, Transit Gateway), Microsoft Azure (VNets, ExpressRoute), Terraform, Ansible |
+| 🔌 **APIs & Libraries** | REST APIs, Microsoft Graph API, Netmiko, NAPALM, ETL pipelines |
+| 📈 **Tools & Observability** | Git, Prometheus, Grafana, SolarWinds, Wireshark, ServiceNow, ITIL change management |
+| 🔐 **Systems, Security & Networking** | Microsoft Entra ID, Active Directory, Zero Trust, RBAC, MFA, TCP/IP, DNS, DHCP, BGP, OSPF, VPN, Firewalls |
 
 ---
 
-## 💼 Professional Experience Deep Dive
-
-### 🏢 **Infrastructure Engineer @ PayPal** | *Jan 2025 – Present* | Texas, USA
-
-**Hybrid Network Validation, Zero Trust & Automation:**
-- ✅ Validate **SD-WAN, firewall, and hybrid Azure/AWS** network changes with network and security teams before production rollout, including readiness checks for rollouts affecting **5,000+ users**
-- 🔍 Troubleshoot and resolve escalated **DNS, DHCP, VPN, and connectivity** issues across hybrid environments using Wireshark, Prometheus/Grafana, and system logs; eliminate recurring root causes to reduce repeat tickets
-- 🔐 Implement **Zero Trust access controls** (Entra ID Conditional Access, MFA, RBAC) across a **2,000+ device** environment to secure network and application access
-- 🪪 Investigate escalated authentication and provisioning issues across **hybrid Active Directory and Entra ID** environments, supporting Windows Server-based identity infrastructure
-- 🤖 Automate configuration reporting and compliance checks with **Ansible, PowerShell, Terraform, and Microsoft Graph API**, reducing manual work by **~35%**
-- 📐 Maintain Visio network diagrams, runbooks, and **ITIL v4** change documentation; participate in **CAB** to plan deployment windows, rollback plans, and post-implementation reviews
-- 🤝 Mentor newer team members on troubleshooting methodology and deployment workflows
-
-**Key Technologies:** `SD-WAN` `Azure` `AWS` `Wireshark` `Prometheus` `Grafana` `Entra ID` `Active Directory` `Ansible` `PowerShell` `Terraform` `Microsoft Graph API` `ITIL v4`
-
----
-
-### 🏢 **Associate Network Engineer @ Provenetix Consulting Services** | *Jan 2021 – Jul 2023* | India
-*Client: Crescent Petroleum*
-
-**Multi-site Enterprise Networking & Hybrid Connectivity:**
-- 🌐 Built and maintained multi-site **LAN/WAN on Cisco IOS/NX-OS** (BGP, OSPF, MPLS, VLANs, EtherChannel) across **30+ devices** and **15+ network segments**
-- ⚡ Tuned **BGP route policy and prefix filtering** for ISP peering, reducing routing convergence time by **~22%**
-- 🛡️ Configured **Cisco ASA and FortiGate** firewalls, IPSec/SSL and GRE tunnels, RADIUS/TACACS+ authentication, and F5 load balancers; supported wireless LAN design for office and branch sites
-- ☁️ Delivered hybrid connectivity across **Azure VNets/ExpressRoute and AWS VPC/Transit Gateway** for **10+ hybrid network paths**
-- 🐍 Wrote **Python (Netmiko, NAPALM), PowerShell, and Ansible** automation for configuration validation and compliance checks, reducing manual configuration work by **~45%**
-- 📊 Monitored performance with **SolarWinds, PRTG, Wireshark, and NetFlow**, reducing MTTR by **~30%**; resolved Tier 2/3 ServiceNow tickets at **98% SLA adherence**
-- 📝 Ran validation for network upgrades, hardware changes, and SD-WAN migrations; authored HLD/LLD documentation, network diagrams, runbooks, and validation reports
-
-**Key Technologies:** `Cisco IOS/NX-OS` `BGP` `OSPF` `MPLS` `Cisco ASA` `FortiGate` `F5` `Azure ExpressRoute` `AWS Transit Gateway` `Python` `Netmiko` `NAPALM` `Ansible` `SolarWinds` `PRTG` `NetFlow` `ServiceNow`
-
----
-
-## 🚀 Projects
-
-<div align="center">
+## 🚀 Software Projects
 
 | **Project** | **What it does** | **Tech** |
 |:-----------|:----------------|:--------|
-| ⚡ [**Spark · Kafka · Cassandra Pipeline**](https://github.com/AjayReddy999/spark-kafka-cassandra-pipeline) | Streams API data through Kafka into Cassandra with Spark Structured Streaming, orchestrated by Airflow | `Spark` `Kafka` `Cassandra` `Airflow` `Docker` |
-| 🧾 [**Uber Expenses Tracking**](https://github.com/AjayReddy999/uber-expenses-tracking) | Parses Uber receipts and loads them through Airflow into Amazon Redshift, visualized in Power BI | `Airflow` `Redshift` `S3` `Python` `Power BI` |
-| 🏛️ [**SQL Data Warehouse**](https://github.com/AjayReddy999/sql-datawarehouse-project) | Bronze, Silver and Gold layers on SQL Server, publishing a star schema for analytics | `SQL Server` `T-SQL` `ETL` `Star Schema` |
-| ✅ [**ETL Validation with Python**](https://github.com/AjayReddy999/etl-validation-with-python-scripting) | Validates an Oracle → PostgreSQL ETL pipeline with Python source/target comparisons | `Python` `Pandas` `Oracle` `PostgreSQL` |
-| 🚚 [**Supply Chain Analysis: AtliQ Mart**](https://github.com/AjayReddy999/supply-chain-analysis-in-the-fmcg-domain-atliqmart) | Power BI report tracking On-Time, In-Full and OTIF delivery for an FMCG manufacturer | `Power BI` `DAX` `Data Modeling` |
-| 🏥 [**U.S. Healthcare Industry Dynamics**](https://github.com/AjayReddy999/us-healthcare-analysis-powerbi) | Multi-page Power BI analysis of hospital performance, patient outcomes and expenses (2019–2020) | `Power BI` `DAX` |
-| 💓 [**Healthcare Data Analysis**](https://github.com/AjayReddy999/healthcare-data-analysis-using-powerbi) | Power BI dashboard on hospital visitor demographics and service usage | `Power BI` `DAX` `Power Query` |
+| 🏦 [**Online Banking**](https://github.com/AjayReddy999/advanced-full-stack-project-with-java-spring-boot-and-react-redux-online-banking) | Full-stack banking app with a Spring Boot REST API and a React/Redux frontend | `Java` `Spring Boot` `React` `Redux` |
+| 🗂️ [**Asset Management & Compliance Dashboard**](https://github.com/AjayReddy999/centralized-asset-management-system-with-compliance-self-audit-dashboard) | Centralizes IT asset inventory and surfaces compliance status for faster audits | `Python` |
 
-</div>
+### 🍴 Open-source forks
+
+Forked from [SlateGitOrg](https://github.com/SlateGitOrg) (MIT). Each repository links to its upstream.
+
+| **Project** | **What it does** | **Tech** |
+|:-----------|:----------------|:--------|
+| 🚪 [**agentgate**](https://github.com/AjayReddy999/agentgate) | Gateway between LLM agents and internal REST APIs: per-agent identity, policies, rate and cost limits, audit log | `Python` `FastAPI` `PostgreSQL` `Redis` |
+| 🔄 [**api-extractor**](https://github.com/AjayReddy999/api-extractor) | Incremental REST extraction into DuckDB with keyset cursors, checkpoints and retry handling | `Python` `REST` `DuckDB` |
+| 🧪 [**retrymask**](https://github.com/AjayReddy999/retrymask) | Separates flaky tests from real regressions in CI history and finds the commit that caused the jump | `Python` `JUnit` `SQLite` |
+| ☸️ [**reconsim**](https://github.com/AjayReddy999/reconsim) | Deterministic simulation testing for Kubernetes controllers, with minimal failing traces | `Python` `Kubernetes` |
+| 🧩 [**plait**](https://github.com/AjayReddy999/plait) | Small Terraform-style infrastructure-as-code engine: HCL-subset parser, plan/apply, state locking | `Go` `IaC` `HCL` |
+| ⚡ [**faultline**](https://github.com/AjayReddy999/faultline) | TCP/HTTP fault-injection proxy and chaos experiment runner that aborts on an SLO breach | `Go` `Prometheus` |
+
+### 📊 Data engineering
+
+| **Project** | **What it does** | **Tech** |
+|:-----------|:----------------|:--------|
+| 📺 [**YouTube Trending ETL on AWS**](https://github.com/AjayReddy999/youtube-trending-etl-aws) | Ingests, cleans and transforms YouTube trending-video data into an analytics-ready dataset | `Python` `AWS` `ETL` |
+| ⚡ [**Spark · Kafka · Cassandra Pipeline**](https://github.com/AjayReddy999/spark-kafka-cassandra-pipeline) | Streams API data through Kafka into Cassandra with Spark Structured Streaming, orchestrated by Airflow | `Spark` `Kafka` `Cassandra` `Airflow` `Docker` |
+| 🧾 [**Uber Expenses Tracking**](https://github.com/AjayReddy999/uber-expenses-tracking) | Parses Uber receipts and loads them through Airflow into Amazon Redshift | `Airflow` `Redshift` `S3` `Python` |
+| 🏛️ [**SQL Data Warehouse**](https://github.com/AjayReddy999/sql-datawarehouse-project) | Bronze, Silver and Gold layers on SQL Server, publishing a star schema | `SQL Server` `T-SQL` `ETL` |
+| ✅ [**ETL Validation with Python**](https://github.com/AjayReddy999/etl-validation-with-python-scripting) | Validates an Oracle → PostgreSQL ETL pipeline with source/target comparisons | `Python` `Pandas` `PostgreSQL` |
+
+---
+
+## 💼 Professional Experience
+
+### 🏢 Infrastructure Engineer @ PayPal | *Jan 2025 – Present* | Texas, USA
+
+- Developed configuration-reporting and compliance-check automation integrating the **Microsoft Graph REST API** with **PowerShell, Ansible, and Terraform**, reducing manual operational work by **~35%**
+- Implemented **Zero Trust** access controls (Entra ID Conditional Access, MFA, RBAC) across **2,000+ devices**
+- Validated SD-WAN, firewall, and **AWS/Azure** hybrid-cloud changes before production releases affecting **5,000+ users**; partnered on rollout readiness, rollback plans, and deployment sequencing
+- Debugged escalated production incidents across DNS, DHCP, VPN, and identity services using **Prometheus/Grafana** metrics, packet captures, and system logs
+- Authored runbooks, design documentation, and change records; supported CAB and post-implementation reviews
+
+### 🏢 Associate Network Engineer @ Provenetix Consulting Services | *Jan 2021 – Jul 2023* | India
+*Client: Crescent Petroleum*
+
+- Built **Python (Netmiko, NAPALM), PowerShell, and Ansible** tooling to validate device configurations and enforce compliance across **30+ devices**, reducing manual configuration work by **~45%**
+- Provisioned **10+ hybrid-cloud connectivity paths** across AWS VPC/Transit Gateway and Azure VNets/ExpressRoute
+- Reduced mean time to resolution by **~30%** using SolarWinds, PRTG, NetFlow, and Wireshark; resolved Tier 2/3 tickets with **98% SLA adherence**
+- Engineered multi-site LAN/WAN and security services across **15+ segments**; tuned BGP route policies to improve convergence time by **~22%**
 
 ---
 
@@ -299,7 +124,7 @@ mindmap
 📍 **Texas, USA** &nbsp;|&nbsp; 📧 [dajaykumarnetworkeng@gmail.com](mailto:dajaykumarnetworkeng@gmail.com) &nbsp;|&nbsp; 📱 [+1 (469) 268-2398](tel:+14692682398)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ajaykumar--networkengineer-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajaykumar-networkengineer/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://applywizz-ajaykumarreddydevarapalli-26257.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ajaykumardevarapalli.com)
 [![GitHub](https://img.shields.io/badge/GitHub-AjayReddy999-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AjayReddy999)
 
 <img src="assets/footer.png" alt="" width="100%" />
