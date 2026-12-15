@@ -41,11 +41,10 @@ Software engineer with **4+ years** of experience building automation, tooling, 
 | **Project** | **What it does** | **Tech** |
 |:-----------|:----------------|:--------|
 | 🏦 [**Online Banking**](https://github.com/AjayReddy999/advanced-full-stack-project-with-java-spring-boot-and-react-redux-online-banking) | Full-stack banking app with a Spring Boot REST API and a React/Redux frontend | `Java` `Spring Boot` `React` `Redux` |
-| 🗂️ [**Asset Management & Compliance Dashboard**](https://github.com/AjayReddy999/centralized-asset-management-system-with-compliance-self-audit-dashboard) | Centralizes IT asset inventory and surfaces compliance status for faster audits | `Python` |
 
-### 🍴 Open-source forks
+### 🧰 Open-source based projects
 
-Forked from [SlateGitOrg](https://github.com/SlateGitOrg) (MIT). Each repository links to its upstream.
+Based on existing MIT-licensed open-source projects, unless noted.
 
 | **Project** | **What it does** | **Tech** |
 |:-----------|:----------------|:--------|
@@ -55,6 +54,7 @@ Forked from [SlateGitOrg](https://github.com/SlateGitOrg) (MIT). Each repository
 | ☸️ [**reconsim**](https://github.com/AjayReddy999/reconsim) | Deterministic simulation testing for Kubernetes controllers, with minimal failing traces | `Python` `Kubernetes` |
 | 🧩 [**plait**](https://github.com/AjayReddy999/plait) | Small Terraform-style infrastructure-as-code engine: HCL-subset parser, plan/apply, state locking | `Go` `IaC` `HCL` |
 | ⚡ [**faultline**](https://github.com/AjayReddy999/faultline) | TCP/HTTP fault-injection proxy and chaos experiment runner that aborts on an SLO breach | `Go` `Prometheus` |
+| 🗂️ [**Asset Management & Compliance Dashboard**](https://github.com/AjayReddy999/centralized-asset-management-system-with-compliance-self-audit-dashboard) | Centralizes IT asset inventory and surfaces compliance status for faster audits. Original by Mohammed Alzu'bi and Sara Maher | `Python` |
 
 ### 📊 Data engineering
 
@@ -62,9 +62,9 @@ Forked from [SlateGitOrg](https://github.com/SlateGitOrg) (MIT). Each repository
 |:-----------|:----------------|:--------|
 | 📺 [**YouTube Trending ETL on AWS**](https://github.com/AjayReddy999/youtube-trending-etl-aws) | Ingests, cleans and transforms YouTube trending-video data into an analytics-ready dataset | `Python` `AWS` `ETL` |
 | ⚡ [**Spark · Kafka · Cassandra Pipeline**](https://github.com/AjayReddy999/spark-kafka-cassandra-pipeline) | Streams API data through Kafka into Cassandra with Spark Structured Streaming, orchestrated by Airflow | `Spark` `Kafka` `Cassandra` `Airflow` `Docker` |
-| 🧾 [**Uber Expenses Tracking**](https://github.com/AjayReddy999/uber-expenses-tracking) | Parses Uber receipts and loads them through Airflow into Amazon Redshift | `Airflow` `Redshift` `S3` `Python` |
-| 🏛️ [**SQL Data Warehouse**](https://github.com/AjayReddy999/sql-datawarehouse-project) | Bronze, Silver and Gold layers on SQL Server, publishing a star schema | `SQL Server` `T-SQL` `ETL` |
-| ✅ [**ETL Validation with Python**](https://github.com/AjayReddy999/etl-validation-with-python-scripting) | Validates an Oracle → PostgreSQL ETL pipeline with source/target comparisons | `Python` `Pandas` `PostgreSQL` |
+| 🧾 [**Uber Expenses Tracking**](https://github.com/AjayReddy999/uber-expenses-tracking) | Parses Uber receipts and loads them through Airflow into Amazon Redshift. Based on work by Ramses Coraspe Valdez | `Airflow` `Redshift` `S3` `Python` |
+| 🏛️ [**SQL Data Warehouse**](https://github.com/AjayReddy999/sql-datawarehouse-project) | Bronze, Silver and Gold layers on SQL Server, publishing a star schema. Based on work by Baraa Khatib Salkini | `SQL Server` `T-SQL` `ETL` |
+| ✅ [**ETL Validation with Python**](https://github.com/AjayReddy999/etl-validation-with-python-scripting) | Validates an Oracle → PostgreSQL ETL pipeline with source/target comparisons. Original by Varma Prasad S | `Python` `Pandas` `PostgreSQL` |
 
 ---
 
