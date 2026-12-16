@@ -68,26 +68,6 @@ agentgate, retrymask, reconsim, plait and faultline are based on existing MIT-li
 
 ---
 
-## 💼 Professional Experience
-
-### 🏢 Infrastructure Engineer @ PayPal | *Jan 2025 – Present* | Texas, USA
-
-- Developed configuration-reporting and compliance-check automation integrating the **Microsoft Graph REST API** with **PowerShell, Ansible, and Terraform**, reducing manual operational work by **~35%**
-- Implemented **Zero Trust** access controls (Entra ID Conditional Access, MFA, RBAC) across **2,000+ devices**
-- Validated SD-WAN, firewall, and **AWS/Azure** hybrid-cloud changes before production releases affecting **5,000+ users**; partnered on rollout readiness, rollback plans, and deployment sequencing
-- Debugged escalated production incidents across DNS, DHCP, VPN, and identity services using **Prometheus/Grafana** metrics, packet captures, and system logs
-- Authored runbooks, design documentation, and change records; supported CAB and post-implementation reviews
-
-### 🏢 Associate Network Engineer @ Provenetix Consulting Services | *Jan 2021 – Jul 2023* | India
-*Client: Crescent Petroleum*
-
-- Built **Python (Netmiko, NAPALM), PowerShell, and Ansible** tooling to validate device configurations and enforce compliance across **30+ devices**, reducing manual configuration work by **~45%**
-- Provisioned **10+ hybrid-cloud connectivity paths** across AWS VPC/Transit Gateway and Azure VNets/ExpressRoute
-- Reduced mean time to resolution by **~30%** using SolarWinds, PRTG, NetFlow, and Wireshark; resolved Tier 2/3 tickets with **98% SLA adherence**
-- Engineered multi-site LAN/WAN and security services across **15+ segments**; tuned BGP route policies to improve convergence time by **~22%**
-
----
-
 ## 🎓 Education
 
 <div align="center">
